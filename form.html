@@ -1,0 +1,81 @@
+<!Doctype html>
+<html>
+
+<head>
+     <title>Learning Forms</title>
+
+</head>
+
+<body>
+
+
+<style>
+     body {
+          font-family: Arial, sans-serif;
+          background-color: #f4f4f4;
+          margin: 0;
+          padding: 0;
+     }
+
+     h1 {
+          text-align: center;
+          margin-bottom: 20px;
+     }
+
+     form {
+          background: #d1d0d0;
+          padding: 20px;  /*to put gaps to the form*/
+          border-radius: 5px; /*not important*/
+         
+          width: 500px; 
+          /* margin: 50px auto; to postion your form */
+          margin-left: 400px;
+          margin-top: 50px;
+     }
+
+     input[type="text"],
+     input[type="email"],
+     input[type="password"],
+     textarea {
+          width: 90%;
+          padding: 10px;
+          margin-bottom: 10px;
+          border: 1px solid #0b9270;
+          border-radius: 4px;
+
+     }
+     button:hover{
+         background-color: #0b9270; 
+     }
+
+</style>
+
+          
+     <form>
+          <h1>Sign Up Inowey College</h1>
+
+          <label for="first_name" >First name</label>
+          <input type="text"  required>
+
+          <label for="last_name">Last name</label>
+          <input type="text"  required>
+
+          <label for="password">Password</label>
+          <input type="password"  required>
+
+          <label for="confirm_password">Confirm Password</label>
+          <input type="password"  required>
+
+          <label for="email">Email</label>
+          <input type="email"  required>
+
+          <textarea id="address"  placeholder="Enter your address"></textarea>
+
+          <button>
+               <input type="submit" value="Submit">
+          </button>
+     </form>
+
+</body>
+
+</html>

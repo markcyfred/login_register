@@ -1,0 +1,103 @@
+<!Doctype html>
+<html>
+<head>
+    <title>Learning Forms</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        
+        form {
+            /* background: #d1d0d0; */
+            padding: 20px;
+            border-radius: 5px;
+            width: 400px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        textarea {
+            width: 90%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #0b9270;
+            border-radius: 4px;
+            outline-color: #c06012;
+        }
+       
+        button {
+            padding: 10px 20px;
+            border: none;
+            background: #0b9270;
+            color: #fff;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #6a920f;
+        }
+
+        
+        
+        
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+        .left-side {
+            background-color: #0b9270;
+            color: #fff;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+            .right-side {
+                flex: 1; /*to take the rest of the space */
+                display: flex; /*to center the form */
+                justify-content: center;/*to center the form */
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left-side">
+            <h2>Welcome to Inowey College</h2>
+            <p>Join us and start your learning journey today!</p>
+            <p>Already have an account? <a href="login.html">Login here</a></p>
+        </div>
+        <div class="right-side">
+            <form>
+                <h1>Sign Up Inowey College</h1>
+                <label for="first_name">First name</label>
+
+                <input type="text" id="first_name" required>
+                <label for="last_name">Last name</label>
+
+                <input type="text" id="last_name" required>
+                <label for="password">Password</label>
+
+                <input type="password" id="password" required>
+                <label for="confirm_password">Confirm Password</label>
+                <input type="password" id="confirm_password" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+
+                <label for="address">Address</label>
+                <textarea id="address" placeholder="Enter your address"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
